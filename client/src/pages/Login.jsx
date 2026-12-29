@@ -32,7 +32,10 @@ const Login = ({mode = "login"}) => {
             permissions and access anywhere.
           </p>
         </div>
+
+      <div>© 2026 GreatStack. All rights reserved.</div>
       </div>
+
     </div>
   )
 }
