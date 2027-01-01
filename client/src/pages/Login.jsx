@@ -33,9 +33,19 @@ const Login = ({mode = "login"}) => {
           </p>
         </div>
 
-      <div>© 2026 GreatStack. All rights reserved.</div>
+      <div className="relative z-10 text-sm text-zinc-500">
+        © 2026 GreatStack. All rights reserved.
       </div>
+      </div>
+      {/* Right Auth Form */}
+      <div className="md:w-1/2 p-8 md:p-12 lg:p-16 flex items-center justify-center">
+      <div className="w-full max-w-md space-y-6 animate-fade-in">
+        <div>
+          <h3>{isLoading ? "Create an account" : isRegister ? "Create Account" : "Login"}</h3>
+        </div>
 
+      </div>
+</div>
     </div>
   )
 }
